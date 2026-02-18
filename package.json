@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-crm-backend-light",
+  "version": "1.0.0",
+  "description": "Lightweight WhatsApp CRM Backend for shared hosting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "crm",
+    "backend"
+  ],
+  "author": "Royal Digital Vault",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "fs-extra": "^11.1.1",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
